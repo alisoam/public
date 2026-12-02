@@ -16,6 +16,14 @@ mkdir -p "$BUN_INSTALL"
 export GRADLE_USER_HOME="$HOME/.local/share/gradle"
 mkdir -p "$GRADLE_USER_HOME"
 
+export npm_config_prefix="$HOME/.local"
+export npm_config_cache="$HOME/.local/share/npm/cache"
+export npm_config_userconfig="$HOME/.config/npm/npmrc"
+mkdir -p "$(dirname "$npm_config_userconfig")" "$npm_config_cache"
+
+export COPILOT_HOME="$HOME/.local/share/copilot"
+mkdir -p "$COPILOT_HOME"
+
 if [ -e "/home/linuxbrew/.linuxbrew/bin/brew" ]; then
     eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 fi
@@ -76,7 +84,15 @@ sd() (
         -a mcp-gateway.divar.dev!private
         -a repos.divar.cloud!private
         -a github.com
+        -a github.io
+        -a githubusercontent.com
+        -a visualstudio.com
+        -a gitlab.com
+        -a gitlab.io
+        -a golang.org
         -a pythonhosted.org
+        -a npmjs.org
+        -a npmjs.com
         -a openai.com
         -a z.ai
         --overlay-mode single
@@ -88,6 +104,7 @@ sd() (
         -r "$HOME/.config/git"
         -r "$HOME/.config/tmux"
         -r "$HOME/.config/nvim"
+        -r "$HOME/.config/npm"
         -r "$HOME/.config/opencode"
         --overlay "$HOME/.cache"
         --overlay "$HOME/.local/state/zsh"
@@ -96,9 +113,11 @@ sd() (
         --overlay "$HOME/.local/share/antigen"
         --overlay "$HOME/.local/share/direnv"
         --overlay "$HOME/.local/share/uv"
+        --overlay "$HOME/.local/share/npm"
         --overlay "$HOME/.local/share/go"
         --overlay "$HOME/.local/share/goenv"
         --overlay "$HOME/.local/share/nvim"
+        --overlay "$HOME/.local/share/copilot"
         --overlay "$HOME/.local/share/opencode"
         --overlay "$project"
         --env "ZDOTDIR=${ZDOTDIR:-$HOME/.config/zsh}"
