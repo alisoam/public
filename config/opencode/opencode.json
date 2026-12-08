@@ -109,6 +109,11 @@
     }
   },
   "mcp": {
+    "figma": {
+      "type": "remote",
+      "url": "https://mcp.figma.com/mcp",
+      "enabled": false
+    },
     "divar-jupyter": {
       "type": "local",
       "command": [
