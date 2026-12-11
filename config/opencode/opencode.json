@@ -109,11 +109,6 @@
     }
   },
   "mcp": {
-    "figma": {
-      "type": "remote",
-      "url": "https://mcp.figma.com/mcp",
-      "enabled": false
-    },
     "divar-jupyter": {
       "type": "local",
       "command": [
@@ -127,34 +122,39 @@
       },
       "enabled": false
     },
-    "divar-copilot": {
+    "divar": {
       "type": "remote",
-      "url": "{env:DIVAR_COPILOT_MCP_URL}",
+      "url": "https://mcp-gateway.divar.dev/mcp",
       "enabled": false
     },
     "divar-observability": {
       "type": "remote",
-      "url": "{env:DIVAR_MCP_URL}/observability",
+      "url": "https://mcp-gateway.divar.dev/mcp/observability",
       "enabled": false
     },
     "divar-development": {
       "type": "remote",
-      "url": "{env:DIVAR_MCP_URL}/development",
+      "url": "https://mcp-gateway.divar.dev/mcp/development",
       "enabled": false
     },
     "divar-data-analysis": {
       "type": "remote",
-      "url": "{env:DIVAR_MCP_URL}/data-analysis",
+      "url": "https://mcp-gateway.divar.dev/mcp/data-analysis",
       "enabled": false
     },
     "divar-platform": {
       "type": "remote",
-      "url": "{env:DIVAR_MCP_URL}/platform",
+      "url": "https://mcp-gateway.divar.dev/mcp/platform",
       "enabled": false
     },
     "divar-metabase": {
       "type": "remote",
-      "url": "{env:DIVAR_METABASE_MCP_URL}",
+      "url": "https://hekmat.data.divar.cloud/api/mcp",
+      "enabled": false
+    },
+    "figma": {
+      "type": "remote",
+      "url": "https://mcp.figma.com/mcp",
       "enabled": false
     },
     "playwright": {

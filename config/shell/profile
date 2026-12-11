@@ -120,12 +120,9 @@ sd() (
         --overlay "$HOME/.local/share/copilot"
         --overlay "$HOME/.local/share/opencode"
         --overlay "$project"
-        --env "ZDOTDIR=${ZDOTDIR:-$HOME/.config/zsh}"
         --env SHELL=/bin/zsh
         --env EDITOR=nvim
         --env VISUAL=nvim
-        --env "DIVAR_METABASE_MCP_URL=${DIVAR_METABASE_MCP_URL:-''}"
-        --env "DIVAR_MCP_URL=${DIVAR_MCP_URL:-''}"
     )
 
     # git-over-ssh host verification (noninteractive launches fail closed without it).
@@ -217,6 +214,7 @@ alias dr='docker run'
 alias dc='docker compose'
 alias dcr='docker compose run --rm -it'
 alias dce='docker compose exec -it'
+alias p='podman'
 alias v='nvim'
 alias o='opencode'
 alias k='kubectl'
